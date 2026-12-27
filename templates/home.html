@@ -1,0 +1,576 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}MoveMate{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="{% static 'videos/moving.mp4' %}" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                🚚 India's Trusted Moving Partner
+            </span>
+
+            <h1>
+                Move Without
+                <span>Stress.</span>
+            </h1>
+
+            <p>
+
+                Packing, Transportation,
+                Unpacking, Cleaning and
+                Home Setup — Everything in one place.
+
+            </p>
+
+
+                <div class="buttons">
+
+    <a href="{% url 'booking' %}" class="btn btn-primary btn-lg">
+        Book Now
+    </a>
+
+    <a href="{% url 'about' %}" class="btn btn-light btn-lg">
+        Learn More
+    </a>
+
+</div>
+
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Our Services
+            </h2>
+
+            <p class="section-subtitle">
+                Everything you need for a hassle-free relocation.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <i class="fa-solid fa-box service-icon"></i>
+
+                    <h4>Professional Packing</h4>
+
+                    <p>
+                        High-quality packing materials ensure your belongings are safe during transit.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <i class="fa-solid fa-truck service-icon"></i>
+
+                    <h4>Transportation</h4>
+
+                    <p>
+                        Secure transport using our own trucks and vehicles with live tracking.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <i class="fa-solid fa-house service-icon"></i>
+
+                    <h4>Unpacking</h4>
+
+                    <p>
+                        Our team carefully unpacks and arranges everything in your new home.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <i class="fa-solid fa-broom service-icon"></i>
+
+                    <h4>Deep Cleaning</h4>
+
+                    <p>
+                        Professional cleaning services before or after your move.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <i class="fa-solid fa-couch service-icon"></i>
+
+                    <h4>Home Setup</h4>
+
+                    <p>
+                        Furniture arrangement and room setup exactly as per your requirements.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <i class="fa-solid fa-warehouse service-icon"></i>
+
+                    <h4>Storage</h4>
+
+                    <p>
+                        Safe and secure temporary storage solutions for your belongings.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="py-5 bg-white">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">How It Works</h2>
+
+            <p class="section-subtitle">
+                Book your move in four simple steps.
+            </p>
+
+        </div>
+
+        <div class="row text-center">
+
+            <div class="col-md-3">
+                <h1>1️⃣</h1>
+                <h4>Book</h4>
+                <p>Schedule your move online.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>2️⃣</h1>
+                <h4>Pack</h4>
+                <p>Our experts safely pack your items.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>3️⃣</h1>
+                <h4>Move</h4>
+                <p>We transport everything securely.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>4️⃣</h1>
+                <h4>Settle In</h4>
+                <p>Unpacking, cleaning and setup completed.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-us py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Why Choose MoveMate?
+            </h2>
+
+            <p class="section-subtitle">
+                We don't just move your belongings—we move your memories safely.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-3">
+
+                <div class="feature-box">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                    <h4>Verified Professionals</h4>
+
+                    <p>
+                        Skilled movers trained to handle every item with care.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="feature-box">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <h4>Live Tracking</h4>
+
+                    <p>
+                        Track your truck in real time from pickup to delivery.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="feature-box">
+
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                    <h4>Affordable Pricing</h4>
+
+                    <p>
+                        Transparent pricing with no hidden charges.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="feature-box">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <h4>24/7 Support</h4>
+
+                    <p>
+                        Our team is always ready to help before and after your move.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-3">
+
+                <h2>10,000+</h2>
+
+                <p>Successful Moves</p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h2>500+</h2>
+
+                <p>Professional Workers</p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h2>50+</h2>
+
+                <p>Cities Covered</p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h2>4.9 ★</h2>
+
+                <p>Customer Rating</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">What Our Customers Say</h2>
+
+            <p class="section-subtitle">
+                Thousands of happy customers trust MoveMate for their relocation.
+            </p>
+
+        </div>
+
+        <p class="text-center small opacity-75">Sample testimonials for demonstration only.</p>
+<div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="testimonial-card">
+
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" class="testimonial-img">
+
+                    <h5>Priya Sharma</h5>
+
+                    <div class="stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+
+                    <p>
+                        "The packing team was excellent. Everything reached safely without any damage."
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="testimonial-card">
+
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="testimonial-img">
+
+                    <h5>Rahul Verma</h5>
+
+                    <div class="stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+
+                    <p>
+                        "Very professional service. They unpacked everything and even arranged my furniture."
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="testimonial-card">
+
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" class="testimonial-img">
+
+                    <h5>Aisha Khan</h5>
+
+                    <div class="stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+
+                    <p>
+                        "Affordable pricing, friendly staff and excellent customer support throughout the move."
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="py-5 bg-white">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<p class="section-subtitle">
+Everything you need to know before booking.
+</p>
+
+</div>
+
+<div class="accordion" id="faqAccordion">
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+
+Do you provide packing materials?
+
+</button>
+
+</h2>
+
+<div id="q1" class="accordion-collapse collapse show">
+
+<div class="accordion-body">
+
+Yes. We provide high-quality boxes, bubble wrap, tapes and protective materials.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+
+Can I track my shipment?
+
+</button>
+
+</h2>
+
+<div id="q2" class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+Yes. You'll receive live tracking updates once your move starts.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">
+
+Do you offer cleaning services?
+
+</button>
+
+</h2>
+
+<div id="q3" class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+Absolutely. We provide deep cleaning before and after relocation.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta-section">
+
+    <div class="container">
+
+        <div class="cta-box text-center">
+
+            <h2>Ready To Move Without Stress?</h2>
+
+            <p>
+                Let MoveMate handle everything from packing to unpacking,
+                while you enjoy a hassle-free relocation.
+            </p>
+
+            <div class="mt-4">
+
+                <a href="{% url 'booking' %}" class="btn btn-warning btn-lg">
+    Book Your Move
+</a>
+
+<a href="{% url 'contact' %}" class="btn btn-outline-light btn-lg">
+    Contact Us
+</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+{% endblock %}
+

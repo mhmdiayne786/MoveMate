@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+
+{% block title %}
+
+Dashboard
+
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+<h1>
+
+Welcome,
+
+{{request.user.first_name}}
+
+👋
+
+</h1>
+
+<hr>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h4>
+
+My Bookings
+
+</h4>
+
+<p>
+
+0 Active
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h4>
+
+Completed Moves
+
+</h4>
+
+<p>
+
+0
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h4>
+
+Pending Payments
+
+</h4>
+
+<p>
+
+₹0
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

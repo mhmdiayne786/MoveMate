@@ -1,0 +1,221 @@
+{% extends 'base.html' %}
+
+{% block title %}Book Your Move{% endblock %}
+
+{% block content %}
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h1 class="fw-bold">
+            Book Your Move
+        </h1>
+
+        <p class="text-muted">
+            Fill in your moving details and let us handle the rest.
+        </p>
+
+    </div>
+
+    <div class="card shadow-lg border-0 rounded-4 p-5">
+
+        <form>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Pickup Address</label>
+
+                    <textarea class="form-control" rows="3"
+                    placeholder="Enter pickup address"></textarea>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Drop Address</label>
+
+                    <textarea class="form-control" rows="3"
+                    placeholder="Enter destination address"></textarea>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+
+                    <label>Moving Date</label>
+
+                    <input type="date"
+                    class="form-control">
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <label>Preferred Time</label>
+
+                    <input type="time"
+                    class="form-control">
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <label>Property Type</label>
+
+                    <select class="form-select">
+
+                        <option>1 BHK</option>
+                        <option>2 BHK</option>
+                        <option>3 BHK</option>
+                        <option>Villa</option>
+                        <option>Office</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label>Vehicle Required</label>
+
+                    <select class="form-select">
+
+                        <option>Mini Truck</option>
+                        <option>Pickup Van</option>
+                        <option>Tempo Traveller</option>
+                        <option>Large Truck</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label>Number of Helpers</label>
+
+                    <select class="form-select">
+
+                        <option>1 Helper</option>
+                        <option>2 Helpers</option>
+                        <option>3 Helpers</option>
+                        <option>4 Helpers</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <h4 class="mt-4 mb-3">
+                Additional Services
+            </h4>
+
+            <div class="row">
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input class="form-check-input"
+                        type="checkbox">
+
+                        <label class="form-check-label">
+
+                            Packing
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input class="form-check-input"
+                        type="checkbox">
+
+                        <label class="form-check-label">
+
+                            Unpacking
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input class="form-check-input"
+                        type="checkbox">
+
+                        <label class="form-check-label">
+
+                            Cleaning
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="form-check">
+
+                        <input class="form-check-input"
+                        type="checkbox">
+
+                        <label class="form-check-label">
+
+                            Home Arrangement
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="mt-4">
+
+                <label>Special Instructions</label>
+
+                <textarea class="form-control"
+                rows="4"
+                placeholder="Mention fragile items or any specific requests..."></textarea>
+
+            </div>
+
+            <div class="text-center mt-5">
+
+                <button class="btn btn-primary btn-lg px-5">
+
+                    Continue
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+{% endblock %}
